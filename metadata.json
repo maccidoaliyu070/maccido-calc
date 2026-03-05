@@ -1,0 +1,5 @@
+{
+  "name": "ProCalc",
+  "description": "A professional-grade calculator with basic arithmetic and square root functions.",
+  "requestFramePermissions": []
+}
